@@ -1,0 +1,11 @@
+﻿@SurveyBasket_HostAddress = https://localhost:7191
+
+POST {{SurveyBasket_HostAddress}}/auth
+Content-Type: application/json
+
+{
+   "email": "admin@Survey-Basket.com",
+  "password": "P@ssw0rd123"
+}
+
+###
